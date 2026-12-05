@@ -1,0 +1,14 @@
+{
+  "name": "chainvote",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blockchain voting system: Solidity contract, Node.js API, Next.js frontend",
+  "scripts": {
+    "setup": "npm install --prefix contracts && npm install --prefix backend && npm install --prefix frontend",
+    "chain": "npm run node --prefix contracts",
+    "deploy": "npm run deploy:local --prefix contracts",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "test": "npm test --prefix contracts"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+
+# contracts
+contracts/artifacts/
+contracts/cache/
+
+# backend
+backend/data/
+
+# frontend
+frontend/.next/
+frontend/next-env.d.ts
